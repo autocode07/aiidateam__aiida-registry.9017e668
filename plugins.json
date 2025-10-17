@@ -1,0 +1,373 @@
+{
+    "core": {
+        "name": "aiida-core",
+        "package_name": "aiida",
+        "entry_point": "",
+        "state": "stable",
+        "pip_url": "aiida-core",
+        "plugin_info": "https://raw.githubusercontent.com/aiidateam/aiida-core/master/setup.json",
+        "code_home": "https://github.com/aiidateam/aiida-core",
+        "documentation_url": "https://aiida-core.readthedocs.io/"
+    },
+    "quantumespresso": {
+        "name": "aiida-quantumespresso",
+        "entry_point": "quantumespresso",
+        "state": "stable",
+        "pip_url": "aiida-quantumespresso",
+        "plugin_info": "https://raw.github.com/aiidateam/aiida-quantumespresso/master/setup.json",
+        "code_home": "https://github.com/aiidateam/aiida-quantumespresso",
+        "documentation_url": "https://aiida-quantumespresso.readthedocs.io/"
+    },
+    "wannier90": {
+        "name": "aiida-wannier90",
+        "entry_point": "wannier90",
+        "state": "stable",
+        "pip_url": "aiida-wannier90",
+        "plugin_info": "https://raw.github.com/aiidateam/aiida-wannier90/master/setup.json",
+        "code_home": "https://github.com/aiidateam/aiida-wannier90",
+        "documentation_url": "https://aiida-wannier90.readthedocs.io/"
+    },
+    "diff": {
+        "name": "aiida-diff",
+        "entry_point": "diff",
+        "state": "stable",
+        "pip_url": "git+https://github.com/aiidateam/aiida-diff#egg=aiida-diff-0.1.0a0",
+        "plugin_info": "https://raw.github.com/aiidateam/aiida-diff/master/setup.json",
+        "code_home": "https://github.com/aiidateam/aiida-diff",
+        "documentation_url": "https://aiida-diff.readthedocs.io/"
+    },
+    "vasp": {
+        "name": "aiida-vasp",
+        "entry_point": "vasp",
+        "state": "development",
+        "pip_url": "aiida-vasp",
+        "code_home": "https://github.com/aiida-vasp/aiida-vasp",
+        "plugin_info": "https://raw.githubusercontent.com/aiida-vasp/aiida-vasp/master/setup.json",
+        "pip_url": "aiida-vasp",
+        "documentation_url": "https://aiida-vasp.readthedocs.io/"
+    },
+    "alloy":{
+        "name": "aiida-alloy",
+        "entry_point": "alloy",
+        "state": "registered",
+        "code_home": "https://github.com/DanielMarchand/aiida-alloy",
+        "plugin_info": "https://raw.githubusercontent.com/DanielMarchand/aiida-alloy/master/setup.json",
+        "pip_url": "git+https://github.com/aiidateam/aiida-alloy"
+    },
+    "cp2k": {
+        "name": "aiida-cp2k",
+        "entry_point": "cp2k",
+        "state": "development",
+        "plugin_info": "https://raw.githubusercontent.com/cp2k/aiida-cp2k/master/setup.json",
+        "code_home": "https://github.com/cp2k/aiida-cp2k",
+        "pip_url": "aiida-cp2k"
+    },
+    "quantumespresso-hp": {
+        "name": "aiida-quantumespresso-hp",
+        "entry_point": "quantumespresso.hp",
+        "state": "development",
+        "plugin_info": "https://raw.githubusercontent.com/sphuber/aiida-quantumespresso-hp/master/setup.json",
+        "code_home": "https://github.com/sphuber/aiida-quantumespresso-hp",
+        "pip_url": "git+https://github.com/sphuber/aiida-quantumespresso-hp"
+    },
+    "fleur": {
+        "name": "aiida-fleur",
+        "entry_point": "fleur",
+        "state": "development",
+        "pip_url": "aiida-fleur",
+        "plugin_info": "https://raw.github.com/JuDFTteam/aiida-fleur/develop/setup.json",
+        "code_home": "https://github.com/JuDFTteam/aiida-fleur/tree/develop",
+        "documentation_url": "https://aiida-fleur.readthedocs.io/"
+    },
+    "siesta": {
+        "name": "aiida-siesta",
+        "entry_point": "siesta",
+        "state": "development",
+        "pip_url": "aiida-siesta",
+        "plugin_info": "https://raw.github.com/albgar/aiida_siesta_plugin/master/setup.json",
+        "code_home": "https://github.com/albgar/aiida_siesta_plugin/tree/master",
+        "documentation_url": "https://aiida-siesta-plugin.readthedocs.io/"
+    },
+    "yambo": {
+        "name": "aiida-yambo",
+        "entry_point": "yambo",
+        "state": "development",
+        "pip_url": "aiida-yambo",
+        "plugin_info": "https://raw.github.com/yambo-code/yambo-aiida/develop/setup.json",
+        "code_home": "https://github.com/yambo-code/yambo-aiida/"
+    },
+    "ase": {
+        "name": "aiida-ase",
+        "entry_point": "ase",
+        "state": "stable",
+        "pip_url": "aiida-ase",
+        "plugin_info": "https://raw.github.com/aiidateam/aiida-ase/master/setup.json",
+        "code_home": "https://github.com/aiidateam/aiida-ase",
+        "documentation_url": "https://aiida-ase.readthedocs.io/"
+    },
+    "codtools": {
+        "name": "aiida-codtools",
+        "entry_point": "codtools",
+        "state": "stable",
+        "pip_url": "aiida-codtools",
+        "plugin_info": "https://raw.githubusercontent.com/aiidateam/aiida-codtools/master/setup.json",
+        "code_home": "https://github.com/aiidateam/aiida-codtools",
+        "documentation_url": "https://aiida-codtools.readthedocs.io/"
+    },
+    "nwchem": {
+        "name": "aiida-nwchem",
+        "entry_point": "nwchem",
+        "state": "stable",
+        "pip_url": "aiida-nwchem",
+        "plugin_info": "https://raw.githubusercontent.com/aiidateam/aiida-nwchem/master/setup.json",
+        "code_home": "https://github.com/aiidateam/aiida-nwchem",
+        "documentation_url": "https://aiida-nwchem.readthedocs.io/"
+    },
+    "phonopy": {
+        "name": "aiida-phonopy",
+        "entry_point": "phonopy",
+        "state": "development",
+        "plugin_info": "https://raw.githubusercontent.com/abelcarreras/aiida-phonopy/master/setup.json",
+        "code_home": "https://github.com/abelcarreras/aiida-phonopy",
+        "pip_url": "git+https://github.com/abelcarreras/aiida-phonopy",
+        "documentation_url": "https://aiida-phonopy.readthedocs.io/"
+    },
+    "lammps": {
+        "name": "aiida-lammps",
+        "entry_point": "lammps",
+        "state": "development",
+        "plugin_info": "https://raw.githubusercontent.com/abelcarreras/aiida-lammps/master/setup.json",
+        "pip_url": "git+https://github.com/abelcarreras/aiida-lammps",
+        "code_home": "https://github.com/abelcarreras/aiida-lammps"
+    },
+    "castep": {
+        "name": "aiida-castep",
+        "entry_point": "castep",
+        "state": "development",
+        "plugin_info": "https://gitlab.com/bz1/aiida-castep/raw/master/setup.json",
+        "code_home": "https://gitlab.com/bz1/aiida-castep",
+        "documentation_url": "https://aiida-castep.readthedocs.io/",
+        "pip_url": "aiida-castep"
+    },
+    "raspa": {
+        "name": "aiida-raspa",
+        "entry_point": "raspa",
+        "state": "development",
+        "plugin_info": "https://raw.github.com/yakutovicha/aiida-raspa/master/setup.json",
+        "code_home": "https://github.com/yakutovicha/aiida-raspa",
+        "pip_url": "aiida-raspa"
+    },
+    "zeopp": {
+        "name": "aiida-zeopp",
+        "entry_point": "zeopp",
+        "state": "stable",
+        "plugin_info": "https://raw.github.com/ltalirz/aiida-zeopp/master/setup.json",
+        "code_home": "https://github.com/ltalirz/aiida-zeopp",
+        "pip_url": "aiida-zeopp"
+    },
+    "gudhi": {
+        "name": "aiida-gudhi",
+        "entry_point": "gudhi",
+        "state": "development",
+        "plugin_info": "https://raw.github.com/ltalirz/aiida-gudhi/master/setup.json",
+        "code_home": "https://github.com/ltalirz/aiida-gudhi",
+        "pip_url": "aiida-gudhi"
+    },
+    "phtools": {
+        "name": "aiida-phtools",
+        "entry_point": "phtools",
+        "state": "development",
+        "plugin_info": "https://raw.github.com/ltalirz/aiida-phtools/master/setup.json",
+        "code_home": "https://github.com/ltalirz/aiida-phtools",
+        "pip_url": "aiida-phtools"
+    },
+    "widgets": {
+        "name": "aiidalab-widgets-base",
+        "state": "development",
+        "plugin_info": "https://raw.github.com/aiidalab/aiidalab-widgets-base/master/setup.json",
+        "code_home": "https://github.com/aiidalab/aiidalab-widgets-base",
+        "pip_url": "aiidalab-widgets-base"
+    },
+    "kkr": {
+        "name": "aiida-kkr",
+        "entry_point": "kkr",
+        "state": "development",
+        "plugin_info": "https://raw.github.com/JuDFTteam/aiida-kkr/develop/setup.json",
+        "code_home": "https://github.com/JuDFTteam/aiida-kkr/tree/develop",
+        "documentation_url": "https://aiida-kkr.readthedocs.io/",
+        "pip_url": "aiida-kkr"
+    },
+    "gollum": {
+        "name": "aiida-gollum",
+        "entry_point": "gollum",
+        "state": "development",
+        "plugin_info": "https://raw.github.com/garsua/aiida-gollum/master/setup.json",
+        "code_home": "https://github.com/garsua/aiida-gollum/",
+        "documentation_url": "https://aiida-gollum.readthedocs.io/",
+        "pip_url": "git+https://github.com/garsua/aiida-gollum"
+    },
+    "ddec": {
+        "name": "aiida-ddec",
+        "entry_point": "ddec",
+        "state": "development",
+        "plugin_info": "https://raw.githubusercontent.com/yakutovicha/aiida-ddec/master/setup.json",
+        "code_home": "https://github.com/yakutovicha/aiida-ddec",
+        "pip_url": "git+https://github.com/yakutovicha/aiida-ddec"
+    },
+    "crystal17": {
+        "name": "aiida-crystal17",
+        "entry_point": "crystal17",
+        "state": "development",
+        "plugin_info": "https://raw.githubusercontent.com/chrisjsewell/aiida-crystal17/master/setup.json",
+        "documentation_url": "https://aiida-crystal17.readthedocs.io",
+        "code_home": "https://github.com/chrisjsewell/aiida-crystal17",
+        "pip_url": "aiida-crystal17"
+    },
+    "z2pack": {
+        "name":"aiida-z2pack",
+        "entry_point":"z2pack",
+        "state":"registered",
+        "code_home":"https://github.com/AntimoMarrazzo/aiida-z2pack",
+        "pip_url":"git+https://github.com/AntimoMarrazzo/aiida-z2pack"
+    },
+    "spex": {
+        "name": "aiida-spex",
+        "entry_point": "spex",
+        "state": "registered",
+        "code_home": "https://github.com/JuDFTteam/aiida-spex",
+        "plugin_info": "https://raw.githubusercontent.com/JuDFTteam/aiida-spex/master/setup.json",
+        "pip_url": "git+https://github.com/JuDFTteam/aiida-spex"
+    },
+    "qeq": {
+        "name": "aiida-qeq",
+        "entry_point": "qeq",
+        "state": "stable",
+        "plugin_info": "https://raw.githubusercontent.com/ltalirz/aiida-qeq/master/setup.json",
+        "code_home": "https://github.com/ltalirz/aiida-qeq",
+        "pip_url": "aiida-qeq"
+    },
+    "optimize": {
+        "name": "aiida-optimize",
+        "entry_point": "optimize",
+        "state": "development",
+        "plugin_info": "https://raw.githubusercontent.com/greschd/aiida-optimize/master/setup.json",
+        "code_home": "https://github.com/greschd/aiida-optimize",
+        "documentation_url": "https://aiida-optimize.readthedocs.io",
+        "pip_url": "aiida-optimize"
+    },
+    "bands-inspect": {
+        "name": "aiida-bands-inspect",
+        "entry_point": "bands_inspect",
+        "state": "development",
+        "plugin_info": "https://raw.githubusercontent.com/greschd/aiida-bands-inspect/master/setup.json",
+        "code_home": "https://github.com/greschd/aiida-bands-inspect",
+        "documentation_url": "https://aiida-bands-inspect.readthedocs.io",
+        "pip_url": "aiida-bands-inspect"
+    },
+    "symmetry-representation": {
+        "name": "aiida-symmetry-representation",
+        "entry_point": "symmetry_representation",
+        "state": "development",
+        "plugin_info": "https://raw.githubusercontent.com/greschd/aiida_symmetry_representation/master/setup.json",
+        "code_home": "https://github.com/greschd/aiida_symmetry_representation",
+        "documentation_url": "https://aiida-symmetry-representation.readthedocs.io",
+        "pip_url": "aiida-symmetry-representation"
+    },
+    "strain": {
+        "name": "aiida-strain",
+        "entry_point": "strain",
+        "state": "development",
+        "plugin_info": "https://raw.githubusercontent.com/greschd/aiida-strain/master/setup.json",
+        "code_home": "https://github.com/greschd/aiida-strain",
+        "documentation_url": "https://aiida-strain.readthedocs.io",
+        "pip_url": "aiida-strain"
+    },
+    "tbmodels": {
+        "name": "aiida-tbmodels",
+        "entry_point": "tbmodels",
+        "state": "development",
+        "plugin_info": "https://raw.githubusercontent.com/greschd/aiida-tbmodels/master/setup.json",
+        "code_home": "https://github.com/greschd/aiida-tbmodels",
+        "documentation_url": "https://aiida-tbmodels.readthedocs.io",
+        "pip_url": "aiida-tbmodels"
+    },
+    "tbextraction": {
+        "name": "aiida-tbextraction",
+        "entry_point": "tbextraction",
+        "state": "development",
+        "plugin_info": "https://raw.githubusercontent.com/greschd/aiida-tbextraction/master/setup.json",
+        "code_home": "https://github.com/greschd/aiida-tbextraction",
+        "documentation_url": "https://aiida-tbextraction.readthedocs.io/",
+        "pip_url": "aiida-tbextraction"
+    },
+    "tcod": {
+        "name": "aiida-tcod",
+        "entry_point": "tcod",
+        "state": "development",
+        "pip_url": "git+https://github.com/aiidateam/aiida-tcod",
+        "plugin_info": "https://raw.github.com/aiidateam/aiida-tcod/master/setup.json",
+        "code_home": "https://github.com/aiidateam/aiida-tcod",
+        "documentation_url": "https://aiida-tcod.readthedocs.io/"
+    },
+    "gaussian-datatypes": {
+        "name": "aiida-gaussian-datatypes",
+        "entry_point": "gaussian",
+        "state": "development",
+        "pip_url": "aiida-gaussian-datatypes",
+        "plugin_info": "https://raw.github.com/dev-zero/aiida-gaussian-datatypes/master/setup.json",
+        "code_home": "https://github.com/dev-zero/aiida-gaussian-datatypes",
+        "documentation_url": "https://github.com/dev-zero/aiida-gaussian-datatypes/blob/master/README.md"
+    },
+    "uppasd": {
+        "name": "aiida-uppasd",
+        "entry_point": "uppasd",
+        "state": "registered",
+        "pip_url": "git+https://github.com/unkcpz/aiida-uppasd",
+        "plugin_info": "https://raw.github.com/uppasd/aiida-uppasd/master/setup.json",
+        "code_home": "https://github.com/uppasd/aiida-uppasd",
+        "documentation_url": "https://github.com/uppasd/aiida-uppasd/blob/master/README.md"
+    },
+    "hea":{
+        "name": "aiida-hea",
+        "entry_point": "hea",
+        "state": "registered",
+        "code_home": "https://github.com/unkcpz/aiida-hea",
+        "plugin_info": "https://raw.github.com/unkcpz/aiida-hea/master/setup.json",
+        "pip_url": "git+https://github.com/unkcpz/aiida-hea",
+        "documentation_url": "https://aiida-hea.readthedocs.io/"
+    },
+    "porousmaterials": {
+        "name": "aiida-porousmaterials",
+        "entry_point": "porousmaterials",
+        "state": "development",
+        "plugin_info": "https://raw.githubusercontent.com/pzarabadip/aiida-porousmaterials/master/setup.json",
+        "code_home": "https://github.com/pzarabadip/aiida-porousmaterials",
+        "pip_url": "git+https://github.com/pzarabadip/aiida-porousmaterials"
+    },
+    "plumed": {
+        "name": "aiida-plumed",
+        "entry_point": "plumed",
+        "state": "development",
+        "code_home": "https://github.com/ConradJohnston/aiida-plumed",
+        "plugin_info": "https://raw.github.com/ConradJohnston/aiida-plumed/AiiDA-v1.0-compatibility/setup.json",
+        "pip_url": "aiida-plumed",
+        "documentation_url": "https://aiida-plumed.readthedocs.io/"
+    },
+    "graphql": {
+        "name": "aiida-graphql",
+        "entry_point": "graphql",
+        "state": "development",
+        "code_home": "https://github.com/dev-zero/aiida-graphql",
+        "plugin_info": "https://raw.github.com/dev-zero/aiida-graphql/develop/pyproject.toml",
+        "pip_url": "aiida-graphql"
+    },
+    "gulp": {
+        "name": "aiida-gulp",
+        "entry_point": "gulp",
+        "state": "development",
+        "plugin_info": "https://raw.githubusercontent.com/chrisjsewell/aiida-gulp/master/setup.json",
+        "documentation_url": "https://aiida-gulp.readthedocs.io",
+        "code_home": "https://github.com/chrisjsewell/aiida-gulp",
+        "pip_url": "aiida-gulp"
+    }
+}
